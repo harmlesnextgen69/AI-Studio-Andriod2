@@ -1,8 +1,6 @@
 name: Build AI Studio APK
-
 on:
 workflow_dispatch:
-
 jobs:
 build:
 runs-on: ubuntu-latest
